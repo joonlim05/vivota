@@ -12,7 +12,7 @@ export default function EventsCarousel() {
 
     {
       id: 2,
-      title: "Complimetary LPA",
+      title: "Complimentary LPA",
       image: "/events/free_lpa.png"
     },
     
